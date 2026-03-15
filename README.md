@@ -1,1 +1,2 @@
-# Fotograf-as-de-Ni-os
+# Fotografías-de-Niños
+Los temas de niños son los más agradecidos, si acertamos a captarlos tal cual son, con toda su naturalidad en ignorancia de la presencia de la cámara. Hay que sacar la foto cuando vayan haciendo lo que quieren, y no se debe nunca pedirles que se queden quietos, ni que miren a la cámara, ni ataviarse expresamente para el retrato. La táctica mejor será la de preparar la cámara sin ser vistos, ajustándose para lograr una zona de enfoque apropiado. 
